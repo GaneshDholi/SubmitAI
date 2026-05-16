@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.deploy.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+backend/venv/
+backend/.venv/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+.pnp
+.pnp.js
+
+# Uploads and local runtime data
+backend/uploads/
+uploads/
+*.log
+backend-local.*.log
+frontend-local.*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Docker / local overrides
+docker-compose.override.yml
